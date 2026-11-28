@@ -1,9 +1,8 @@
 cask "sanelo" do
-  version "25"
-  sha256 "0bd1782374b8b7435e15b4288e887f279d20e122b6bc203469d7b567d8dd0473"
+  version "46"
+  sha256 "a640e8dbda50d9ba5d78c2aa5ed1b729455758df3a28d06f476453224ad16211"
 
-  url "https://github.com/AetosStore/Sanelo/releases/download/v#{version}/Sanelo-#{version}.dmg",
-      verified: "github.com/AetosStore/Sanelo/"
+  url "https://github.com/AetosStore/Sanelo/releases/download/v#{version}/Sanelo-#{version}.dmg"
   name "Sanelo"
   desc "On-device dictation that transcribes speech and pastes it into the focused app"
   homepage "https://sanelo.app/"
@@ -38,7 +37,8 @@ cask "sanelo" do
 
     Then open Sanelo from the menu bar and choose "Licence..." to enter it.
 
-    First launch downloads about 4 GB of speech and cleanup models. After that
-    Sanelo transcribes locally and no audio leaves the Mac.
+    The speech model is included in the app. First launch downloads the
+    transcript cleanup model, about 1.8 GB. After that Sanelo transcribes
+    locally and no audio leaves the Mac.
   EOS
 end
